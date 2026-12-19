@@ -1,20 +1,16 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/bonsai-banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="docs/images/bonsai-banner-light.png">
-  <img src="docs/images/bonsai-banner-light.png" width="100%" alt="Bonsai: A keyboard-first desktop client for Roblox.">
-</picture>
+<h1><img src="docs/images/banner.webp" width="100%" alt="Bonsai"></h1>
 
-**A fast, keyboard-first desktop client for Roblox, built for people with more than one account.**
+**A keyboard-first desktop client for managing multiple Roblox accounts.**
+
+[Releases](https://github.com/6E6B/bonsai/releases) · [Install](#install) · [Features](docs/features.md) · [Plugins](docs/plugins.md) · [Building](#building) · [Architecture](AGENTS.md)
 
 [![Rust](https://github.com/6E6B/bonsai/actions/workflows/rust.yml/badge.svg)](https://github.com/6E6B/bonsai/actions/workflows/rust.yml)
 [![UI](https://github.com/6E6B/bonsai/actions/workflows/ui.yml/badge.svg)](https://github.com/6E6B/bonsai/actions/workflows/ui.yml)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 [![Downloads](https://img.shields.io/github/downloads/6E6B/bonsai/total)](https://github.com/6E6B/bonsai/releases)
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
-
-[Releases](https://github.com/6E6B/bonsai/releases) · [Features](docs/features.md) · [Install](#install) · [Plugins](docs/plugins.md) · [Building](#building) · [Architecture](AGENTS.md)
 
 </div>
 
